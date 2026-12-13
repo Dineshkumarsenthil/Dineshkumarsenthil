@@ -2,9 +2,9 @@
 
 # Dineshkumar S
 
-### Cloud & DevOps Engineer · Backend Developer
+### AWS DevOps Engineer
 
-Associate Software Engineer @ Stackly · AWS Certified Solutions Architect – Associate
+AWS Certified Solutions Architect – Associate
 📍 Salem, Tamil Nadu, India
 
 <a href="https://www.linkedin.com/in/dineshkumar-senthilkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -24,14 +24,17 @@ Associate Software Engineer @ Stackly · AWS Certified Solutions Architect – A
 
 | Project | Stack |
 |---|---|
-| **Self-Healing AWS Infrastructure**: auto-restores stopped EC2 instances | Terraform · Lambda · CloudWatch · SNS |
+| [**Self-Healing AWS Infrastructure**](https://github.com/Dineshkumarsenthil/aws-self-healing-ec2-terraform): auto-restores stopped EC2 instances | Terraform · Lambda · EventBridge · IAM |
+| [**Kubernetes GitOps Workflow**](https://github.com/Dineshkumarsenthil/gitops-workflow-argocd-helm): Git as source of truth, auto-sync, self-heal, Git-based rollbacks | Kubernetes · Argo CD · Helm · Git |
 | [**Smart E-Commerce Platform**](https://github.com/Dineshkumarsenthil/smart-ecommerce-platform): auth, payments, refunds, recommendations | React · FastAPI · Django · MySQL |
 | [**Blog Management Platform**](https://github.com/Dineshkumarsenthil/blog-management): subscriptions, billing, notifications | FastAPI · SQLAlchemy · JWT · Auth0 |
 
 ## 💼 Experience
 
-- **Associate Software Engineer**, Stackly · 2026 – Present
-- **AWS DevOps Intern**, Palle Technologies · 2025
+- **NextGen Telco & Cloud Associate (Intern)**, Telco Learn, Bengaluru · Nov 2025 – Jan 2026
+  Linux · Docker · Kubernetes · SDN/NFV · 5G · VLANs · Wireshark · Cisco Packet Tracer
+- **AWS DevOps Intern**, Palle Technologies, Bengaluru · May 2025 – Oct 2025
+  AWS (EC2, S3, IAM, VPC) · CloudWatch · Terraform · Jenkins CI/CD · Docker · Linux
 
 ## 📜 Certifications
 
